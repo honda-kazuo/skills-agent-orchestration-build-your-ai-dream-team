@@ -1,0 +1,36 @@
+{
+  "projects": [
+    {
+      "name": "Atlas Client Portal",
+      "owner": "Mona Patel",
+      "status": "On Track",
+      "recentActivity": "Access review completed; the team is preparing the next release candidate.",
+      "priority": "High",
+      "summary": "A simpler client workspace for reviewing deliverables, approvals, and project updates."
+    },
+    {
+      "name": "Field Notes Mobile",
+      "owner": "Jordan Lee",
+      "status": "In Progress",
+      "recentActivity": "Offline sync testing began this week with the field operations group.",
+      "priority": "Medium",
+      "summary": "A mobile-first way for field teams to capture notes and share them with project leads."
+    },
+    {
+      "name": "Northstar Analytics",
+      "owner": "Sam Rivera",
+      "status": "At Risk",
+      "recentActivity": "The data migration surfaced gaps in two upstream reporting feeds.",
+      "priority": "High",
+      "summary": "A shared reporting view that helps teams spot delivery trends and emerging risks."
+    },
+    {
+      "name": "Onboarding Refresh",
+      "owner": "Avery Chen",
+      "status": "Planning",
+      "recentActivity": "Contributor interviews are scheduled for the start of next week.",
+      "priority": "Low",
+      "summary": "A clearer first-week experience with practical guides for new team members."
+    }
+  ]
+}
